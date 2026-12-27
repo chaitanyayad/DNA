@@ -247,7 +247,7 @@ JWT_EXPIRY_MINUTES=480
 
 # macOS / Linux
 cat > backend/.env <<EOF
-DATABASE_URL=postgresql+asyncpg://postgres:Moneypal_36@db:5432/distributor_gis
+DATABASE_URL=postgresql+asyncpg://postgres:<ur_pass>@db:5432/distributor_gis
 JWT_SECRET_KEY=change-this-to-a-long-random-string
 JWT_ALGORITHM=HS256
 JWT_EXPIRY_MINUTES=480
